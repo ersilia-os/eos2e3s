@@ -3,7 +3,7 @@
 Bioactivity prediction of growth inhibition in Pseudomonas aeruginosa, trained as binary (active/inactive) classifiers from publicly available data in ChEMBL. Independent models are trained on multiple bioactivity datasets, corresponding to single-point (Inhibition) and dose-response (MIC) assays, among others. A ranking score is provided for each model alongside a combined consensus score.
 
 This model was incorporated on 2026-05-19.
-Last packaged on 2026-11-18.
+Last packaged on 2026-12-06.
 
 ## Information
 ### Identifiers
@@ -52,12 +52,12 @@ _10 of 15 columns are shown_
 ### Resource Consumption
 - **Model Size (Mb):** `364`
 - **Environment Size (Mb):** `7954`
-- **Image Size (Mb):** `3954.01`
+- **Image Size (Mb):** `3962.08`
 
 **Computational Performance (seconds):**
-- 10 inputs: `53.33`
-- 100 inputs: `47.3`
-- 10000 inputs: `1569.5`
+- 10 inputs: `48.4`
+- 100 inputs: `39.39`
+- 10000 inputs: `1205.49`
 
 ### References
 - **Source Code**: [https://github.com/ersilia-os/chembl-antimicrobial-models](https://github.com/ersilia-os/chembl-antimicrobial-models)
