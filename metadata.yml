@@ -23,8 +23,8 @@ Output:
 Output Dimension: 15
 Output Consistency: Fixed
 Interpretation: Probability of antimicrobial activity against Pseudomonas 
-  aeruginosa from 14 ChEMBL-trained sub-models, plus a quality-weighted 
-  consensus score.
+  aeruginosa from 14 ChEMBL-trained sub-models, plus a 
+  consensus score weighted by sub-model performance and training-set size.
 Tag:
   - Gram-negative bacteria
   - ESKAPE
